@@ -1,23 +1,58 @@
 # Duarte Peixoto
 
-I'm a second-year Computer Systems Engineering student at UPCA in Braga, Portugal. I'm looking for a **full-time remote junior full-stack role** or a **software engineering internship**.
+Estudo Engenharia de Sistemas Informáticos na UPCA e vivo em Braga. Procuro uma **posição júnior full-stack a tempo inteiro, em regime remoto**, ou um **estágio em desenvolvimento de software**.
 
-## Start with [LoveReality](https://github.com/Duartepxto/loja-lovereality)
+Gosto de criar aplicações a partir de perguntas concretas. No F1 Engineer e no Loumer, a pergunta foi a mesma. **Onde perdi tempo?** Num caso, a resposta está na telemetria de um carro. No outro, no percurso de uma bicicleta.
 
-I built a multilingual storefront with Next.js, React, Prisma and MySQL. A shopper can open a campaign photo, choose an item and check out with Stripe in test mode. I tested the full order cycle, including what happens to reserved stock when an order is cancelled.
+[LinkedIn](https://www.linkedin.com/in/duarte-peixoto-b96189397/) · [Experimentar a LoveReality](https://loja-lovereality.vercel.app/pt)
 
-[Explore the live demo](https://loja-lovereality.vercel.app/en)
+## Projetos individuais
 
-## From the track to the trail
+### [LoveReality](https://github.com/Duartepxto/loja-lovereality)
 
-I borrowed an idea from racing for my mountain biking app. A finish time tells you how fast you were. Sector times tell you **where** you were faster.
+Criei uma loja de moda em português, inglês e espanhol. Cada fotografia da coleção funciona como uma entrada para o catálogo. O cliente pode escolher uma peça, consultar tamanhos e fazer uma encomenda de teste. Integrei o Stripe com o histórico de encomendas e a gestão de stock, incluindo a reposição dos artigos após um cancelamento.
 
-- [F1 Engineer](https://github.com/Duartepxto/f1-engineer) decodes F1 25 telemetry over UDP. I built a packet simulator so I could test the dashboard without starting the game.
-- [Loumer](https://github.com/Duartepxto/Loumer) records GPS tracks on Android, detects sector crossings and compares each descent with a personal best. I used React Native, Expo and SQLite.
+*Next.js, React, Prisma, MySQL, Stripe*
 
-## Desktop tools
+### [Clipy](https://github.com/Duartepxto/Clipy)
 
-- [Clipy](https://github.com/Duartepxto/Clipy) brings Claude Code, OpenCode and Codex into one workspace. I built the local integrations, live task updates and approval flow. A friend's project, Orbit, inspired the interface design.
-- [Clara](https://github.com/Duartepxto/Clara) helps Windows users investigate slow startups and disk usage. It shows what would change and asks for confirmation before applying a fix.
+Desenvolvi um espaço de trabalho para coordenar equipas de agentes de IA. Num mapa interativo, o utilizador distribui tarefas, acompanha a passagem de trabalho entre agentes e decide quais as ações que exigem aprovação. Cada agente tem memória e rotinas próprias. Integrei Claude Code, OpenCode e Codex. O design da interface teve como referência o Orbit, um projeto de um amigo.
 
-I speak Portuguese and English. [Connect on LinkedIn](https://www.linkedin.com/in/duarte-peixoto-b96189397/).
+*TypeScript, React, Electron, WebSocket*
+
+### [F1 Engineer](https://github.com/Duartepxto/f1-engineer)
+
+Criei um engenheiro de corrida virtual para ajudar os pilotos de F1 25 a perceber onde perdem tempo e como melhorar. Os painéis de telemetria adaptam-se aos treinos, à qualificação e à corrida. O piloto pode rever sessões gravadas, comparar voltas e pedir ao assistente de IA que interprete os dados e sugira ajustes ao carro.
+
+*TypeScript, React, Electron, UDP*
+
+### [Loumer](https://github.com/Duartepxto/Loumer)
+
+Desenvolvi uma aplicação Android para ciclistas de downhill e enduro perceberem em que partes do percurso ganharam ou perderam tempo. A aplicação grava a descida por GPS com o ecrã bloqueado, reconhece a pista e compara cada setor com a melhor marca pessoal ou com a descida de um amigo.
+
+*React Native, Expo, SQLite, GPS*
+
+### [Clara](https://github.com/Duartepxto/Clara)
+
+Criei uma aplicação para ajudar quem tem um PC lento a perceber a causa e a decidir o que fazer. A Clara cruza o consumo de recursos com os registos do Windows, mostra o espaço ocupado por cada pasta e explica que programas arrancam com o sistema. O utilizador pode rever e reverter alterações ao arranque.
+
+*JavaScript, Electron, Windows*
+
+<details>
+<summary>English version</summary>
+
+I'm a Computer Systems Engineering student at UPCA based in Braga, Portugal. I'm looking for a **full-time remote junior full-stack role** or a **software engineering internship**.
+
+[LinkedIn](https://www.linkedin.com/in/duarte-peixoto-b96189397/) · [Try LoveReality](https://loja-lovereality.vercel.app/en)
+
+**[LoveReality](https://github.com/Duartepxto/loja-lovereality)** — Built a storefront in Portuguese, English and Spanish where shoppers can pick garments from a campaign photo and place a test order. I linked Stripe Checkout to order history and inventory, including stock restoration after cancellation.
+
+**[Clipy](https://github.com/Duartepxto/Clipy)** — Built a visual workspace for coordinating AI agents. Users can delegate work, follow handoffs and set approval rules. Each agent has its own memory and routines. I integrated Claude Code, OpenCode and Codex. A friend’s project, Orbit, inspired the interface design.
+
+**[F1 Engineer](https://github.com/Duartepxto/f1-engineer)** — Built a virtual race engineer for F1 25 to help drivers find where they lose time. Live telemetry dashboards adapt to practice, qualifying and races. Drivers can replay sessions, compare laps and ask an AI assistant for setup advice based on their data.
+
+**[Loumer](https://github.com/Duartepxto/Loumer)** — Built an Android app that helps downhill and enduro riders pinpoint where they gain or lose time. It records GPS tracks with the screen locked, recognises trails and compares each sector against a personal best or a friend’s run.
+
+**[Clara](https://github.com/Duartepxto/Clara)** — Built a Windows app that helps people investigate a slow PC. Clara combines resource usage with event logs, maps disk space by folder and lets users review and reverse changes to startup apps.
+
+</details>
