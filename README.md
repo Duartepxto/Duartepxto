@@ -32,7 +32,7 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/loja-lovereality">
-        <img src="https://raw.githubusercontent.com/Duartepxto/loja-lovereality/main/public/autumn/ultima-volta/campanha-colecao-v2.webp" alt="LoveReality" width="320" height="200" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Duartepxto/main/lovereality-scroll.gif" alt="LoveReality" width="320" height="200" />
       </a>
     </td>
     <td valign="middle">
