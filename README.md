@@ -13,13 +13,75 @@
 
 Desenvolvo software focado em problemas práticos — de plataformas web com pagamentos reais a apps desktop/mobile que processam telemetria em tempo real e coordenam agentes de IA.
 
-| Projeto | Área | O que faz | Stack principal |
-| :--- | :--- | :--- | :--- |
-| [**Clipy**](https://github.com/Duartepxto/Clipy) | Desktop · IA | Workspace visual para coordenar equipas de agentes de IA (Claude Code, OpenCode, Codex) com memória, rotinas e aprovações. | `TypeScript` `React` `Electron` `WebSocket` |
-| [**LoveReality**](https://github.com/Duartepxto/loja-lovereality) | Web · Full-Stack | Loja multilingue (PT/EN/ES) com contas, catálogo interativo, histórico de encomendas, stock e Stripe em modo de teste. | `Next.js` `React` `Prisma` `MySQL` `Stripe` |
-| [**F1 Engineer**](https://github.com/Duartepxto/f1-engineer) | Desktop · Tempo Real | Telemetria via UDP para F1 25, painéis adaptativos por sessão, comparação de voltas e assistente de IA para setups. | `TypeScript` `React` `Electron` `UDP` |
-| [**Loumer**](https://github.com/Duartepxto/Loumer) | Mobile · GPS | App Android para downhill e enduro com gravação GPS em segundo plano, deteção de pistas e comparação por setor. | `React Native` `Expo` `TypeScript` `SQLite` |
-| [**Clara**](https://github.com/Duartepxto/Clara) | Desktop · Windows | Diagnóstico de PC lento cruzando recursos e registos do Windows, análise de disco e gestão reversível de arranque. | `JavaScript` `Electron` `Windows` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Duartepxto/Clipy">
+        <img src="https://raw.githubusercontent.com/Duartepxto/Clipy/main/docs/media/map.gif" alt="Clipy" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Duartepxto/Clipy"><b>Clipy</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20IA-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · IA" />
+      <br />
+      <sub>Workspace visual para coordenar equipas de agentes de IA (Claude Code, OpenCode e Codex) com memória, rotinas e aprovações.</sub>
+      <br /><br />
+      <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>WebSocket</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Duartepxto/loja-lovereality">
+        <img src="https://raw.githubusercontent.com/Duartepxto/loja-lovereality/main/public/autumn/ultima-volta/campanha-colecao-v2.webp" alt="LoveReality" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Duartepxto/loja-lovereality"><b>LoveReality</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Web%20%C2%B7%20Full--Stack-F1E7D0?style=flat-square&labelColor=1A1712" alt="Web · Full-Stack" />
+      <br />
+      <sub>Loja multilingue (PT/EN/ES) com contas, catálogo interativo, histórico de encomendas, stock e Stripe em modo de teste.</sub>
+      <br /><br />
+      <code>Next.js</code> <code>React</code> <code>Prisma</code> <code>MySQL</code> <code>Stripe</code>
+      &nbsp;·&nbsp; <a href="https://loja-lovereality.vercel.app/pt"><sub>Demo ↗</sub></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Duartepxto/f1-engineer">
+        <img src="https://raw.githubusercontent.com/Duartepxto/f1-engineer/main/docs/media/corrida.png" alt="F1 Engineer" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Duartepxto/f1-engineer"><b>F1 Engineer</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Tempo%20Real-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Tempo Real" />
+      <br />
+      <sub>Telemetria em tempo real via UDP para F1 25, painéis adaptativos por sessão, comparação de voltas e assistente de IA para setups.</sub>
+      <br /><br />
+      <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>UDP</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Duartepxto/Loumer">
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/loumer-mobile/assets/design/inicio-serra.jpg" alt="Loumer" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Duartepxto/Loumer"><b>Loumer</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Mobile%20%C2%B7%20GPS-F1E7D0?style=flat-square&labelColor=1A1712" alt="Mobile · GPS" />
+      <br />
+      <sub>App Android para downhill e enduro com gravação GPS em segundo plano, deteção de pistas e comparação por setor.</sub>
+      <br /><br />
+      <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Duartepxto/Clara">
+        <img src="https://raw.githubusercontent.com/Duartepxto/Clara/main/docs/media/visao-geral.png" alt="Clara" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Duartepxto/Clara"><b>Clara</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Windows-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Windows" />
+      <br />
+      <sub>Aplicação Windows para diagnosticar PC lento cruzando consumo de recursos e registos do sistema, análise de espaço em disco e gestão reversível de arranque.</sub>
+      <br /><br />
+      <code>JavaScript</code> <code>Electron</code> <code>Windows</code>
+    </td>
+  </tr>
+</table>
 
 > **Foco técnico nos repositórios:** releases automatizadas e pipelines de CI com GitHub Actions, documentação clara e interfaces pensadas para uso real.
 
