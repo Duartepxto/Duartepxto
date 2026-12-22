@@ -1,7 +1,7 @@
 # Duarte Peixoto
 
 **Junior Software Developer · Full-Stack, Desktop & Mobile**  
-<sub>Braga, Portugal · 2.º ano de Engenharia de Sistemas Informáticos na UPCA (ex-IPCA)</sub>
+<sub>Braga, Portugal | 2.º ano de Engenharia de Sistemas Informáticos na UPCA</sub>
 
 [![Status](https://img.shields.io/badge/status-open%20to%20remote%20junior%20roles-FFB04D?style=flat-square&labelColor=1A1712)](https://www.linkedin.com/in/duarte-peixoto-b96189397/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-duarte--peixoto-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1A1712)](https://www.linkedin.com/in/duarte-peixoto-b96189397/)
