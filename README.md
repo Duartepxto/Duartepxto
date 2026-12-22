@@ -15,11 +15,12 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/Clipy">
-        <img src="https://raw.githubusercontent.com/Duartepxto/Clipy/main/docs/media/map.gif" alt="Clipy" width="100%" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Clipy/main/docs/media/map.gif" alt="Clipy" width="320" height="200" />
       </a>
-      <br /><br />
+    </td>
+    <td valign="middle">
       <a href="https://github.com/Duartepxto/Clipy"><b>Clipy</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20IA-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · IA" />
       <br />
@@ -27,11 +28,14 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
       <br /><br />
       <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>WebSocket</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/loja-lovereality">
-        <img src="https://raw.githubusercontent.com/Duartepxto/loja-lovereality/main/public/autumn/ultima-volta/campanha-colecao-v2.webp" alt="LoveReality" width="100%" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/loja-lovereality/main/public/autumn/ultima-volta/campanha-colecao-v2.webp" alt="LoveReality" width="320" height="200" />
       </a>
-      <br /><br />
+    </td>
+    <td valign="middle">
       <a href="https://github.com/Duartepxto/loja-lovereality"><b>LoveReality</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Web%20%C2%B7%20Full--Stack-F1E7D0?style=flat-square&labelColor=1A1712" alt="Web · Full-Stack" />
       <br />
@@ -42,11 +46,12 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/f1-engineer">
-        <img src="https://raw.githubusercontent.com/Duartepxto/f1-engineer/main/docs/media/corrida.png" alt="F1 Engineer" width="100%" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/f1-engineer/main/docs/media/corrida.png" alt="F1 Engineer" width="320" height="200" />
       </a>
-      <br /><br />
+    </td>
+    <td valign="middle">
       <a href="https://github.com/Duartepxto/f1-engineer"><b>F1 Engineer</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Tempo%20Real-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Tempo Real" />
       <br />
@@ -54,11 +59,16 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
       <br /><br />
       <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>UDP</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/Loumer">
-        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/loumer-mobile/assets/design/inicio-serra.jpg" alt="Loumer" width="100%" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/home.webp" alt="Loumer Início" height="196" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/track.webp" alt="Loumer Pista" height="196" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/record.webp" alt="Loumer Gravar" height="196" />
       </a>
-      <br /><br />
+    </td>
+    <td valign="middle">
       <a href="https://github.com/Duartepxto/Loumer"><b>Loumer</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Mobile%20%C2%B7%20GPS-F1E7D0?style=flat-square&labelColor=1A1712" alt="Mobile · GPS" />
       <br />
@@ -68,15 +78,16 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/Clara">
-        <img src="https://raw.githubusercontent.com/Duartepxto/Clara/main/docs/media/visao-geral.png" alt="Clara" width="100%" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Clara/main/docs/media/visao-geral.png" alt="Clara" width="320" height="200" />
       </a>
-      <br /><br />
+    </td>
+    <td valign="middle">
       <a href="https://github.com/Duartepxto/Clara"><b>Clara</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Windows-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Windows" />
       <br />
-      <sub>Aplicação Windows para diagnosticar PC lento cruzando consumo de recursos e registos do sistema, análise de espaço em disco e gestão reversível de arranque.</sub>
+      <sub>Diagnóstico de PC lento cruzando consumo de recursos e registos do Windows, análise de disco e gestão reversível de arranque.</sub>
       <br /><br />
       <code>JavaScript</code> <code>Electron</code> <code>Windows</code>
     </td>
