@@ -11,7 +11,7 @@
 
 ### O que construo
 
-Desenvolvo software focado em problemas práticos — de plataformas web com pagamentos reais a apps desktop/mobile que processam telemetria em tempo real e coordenam agentes de IA.
+Desenvolvo software focado em problemas práticos de plataformas web com pagamentos reais a apps desktop/mobile que processam telemetria em tempo real e coordenam agentes de IA.
 
 <table>
   <tr>
@@ -94,7 +94,7 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
   </tr>
 </table>
 
-> **Foco técnico nos repositórios:** releases automatizadas e pipelines de CI com GitHub Actions, documentação clara e interfaces pensadas para uso real.
+> 
 
 ---
 
@@ -128,4 +128,4 @@ Desenvolvo software focado em problemas práticos — de plataformas web com pag
 
 ---
 
-<sub>Disponível para oportunidades <b>remotas júnior</b> (full-time ou part-time). Contacto direto pelo <a href="https://www.linkedin.com/in/duarte-peixoto-b96189397/">LinkedIn</a>.</sub>
+
