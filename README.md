@@ -1,58 +1,58 @@
 # Duarte Peixoto
 
-Estudo Engenharia de Sistemas Informáticos na UPCA e vivo em Braga. Procuro uma **posição júnior full-stack a tempo inteiro, em regime remoto**, ou um **estágio em desenvolvimento de software**.
+**Junior Software Developer · Full-Stack, Desktop & Mobile**  
+<sub>Braga, Portugal · 2.º ano de Engenharia de Sistemas Informáticos na UPCA (ex-IPCA)</sub>
 
-Gosto de criar aplicações a partir de perguntas concretas. No F1 Engineer e no Loumer, a pergunta foi a mesma. **Onde perdi tempo?** Num caso, a resposta está na telemetria de um carro. No outro, no percurso de uma bicicleta.
+[![Status](https://img.shields.io/badge/status-open%20to%20remote%20junior%20roles-FFB04D?style=flat-square&labelColor=1A1712)](https://www.linkedin.com/in/duarte-peixoto-b96189397/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-duarte--peixoto-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1A1712)](https://www.linkedin.com/in/duarte-peixoto-b96189397/)
+[![Live Demo](https://img.shields.io/badge/demo-LoveReality-F1E7D0?style=flat-square&logo=vercel&logoColor=white&labelColor=1A1712)](https://loja-lovereality.vercel.app/pt)
 
-[LinkedIn](https://www.linkedin.com/in/duarte-peixoto-b96189397/) · [Experimentar a LoveReality](https://loja-lovereality.vercel.app/pt)
+---
 
-## Projetos individuais
+### O que construo
 
-### [LoveReality](https://github.com/Duartepxto/loja-lovereality)
+Desenvolvo software focado em problemas práticos — de plataformas web com pagamentos reais a apps desktop/mobile que processam telemetria em tempo real e coordenam agentes de IA.
 
-Criei uma loja de moda em português, inglês e espanhol. Cada fotografia da coleção funciona como uma entrada para o catálogo. O cliente pode escolher uma peça, consultar tamanhos e fazer uma encomenda de teste. Integrei o Stripe com o histórico de encomendas e a gestão de stock, incluindo a reposição dos artigos após um cancelamento.
+| Projeto | Área | O que faz | Stack principal |
+| :--- | :--- | :--- | :--- |
+| [**Clipy**](https://github.com/Duartepxto/Clipy) | Desktop · IA | Workspace visual para coordenar equipas de agentes de IA (Claude Code, OpenCode, Codex) com memória, rotinas e aprovações. | `TypeScript` `React` `Electron` `WebSocket` |
+| [**LoveReality**](https://github.com/Duartepxto/loja-lovereality) | Web · Full-Stack | Loja multilingue (PT/EN/ES) com contas, catálogo interativo, histórico de encomendas, stock e Stripe em modo de teste. | `Next.js` `React` `Prisma` `MySQL` `Stripe` |
+| [**F1 Engineer**](https://github.com/Duartepxto/f1-engineer) | Desktop · Tempo Real | Telemetria via UDP para F1 25, painéis adaptativos por sessão, comparação de voltas e assistente de IA para setups. | `TypeScript` `React` `Electron` `UDP` |
+| [**Loumer**](https://github.com/Duartepxto/Loumer) | Mobile · GPS | App Android para downhill e enduro com gravação GPS em segundo plano, deteção de pistas e comparação por setor. | `React Native` `Expo` `TypeScript` `SQLite` |
+| [**Clara**](https://github.com/Duartepxto/Clara) | Desktop · Windows | Diagnóstico de PC lento cruzando recursos e registos do Windows, análise de disco e gestão reversível de arranque. | `JavaScript` `Electron` `Windows` |
 
-*Next.js, React, Prisma, MySQL, Stripe*
+> **Foco técnico nos repositórios:** releases automatizadas e pipelines de CI com GitHub Actions, documentação clara e interfaces pensadas para uso real.
 
-### [Clipy](https://github.com/Duartepxto/Clipy)
+---
 
-Desenvolvi um espaço de trabalho para coordenar equipas de agentes de IA. Num mapa interativo, o utilizador distribui tarefas, acompanha a passagem de trabalho entre agentes e decide quais as ações que exigem aprovação. Cada agente tem memória e rotinas próprias. Integrei Claude Code, OpenCode e Codex. O design da interface teve como referência o Orbit, um projeto de um amigo.
+### Stack
 
-*TypeScript, React, Electron, WebSocket*
+**Linguagens & Web**
 
-### [F1 Engineer](https://github.com/Duartepxto/f1-engineer)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=1A1712)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white&labelColor=1A1712)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white&labelColor=1A1712)
+![Next.js](https://img.shields.io/badge/Next.js-FFFFFF?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=1A1712)
+![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=1A1712)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white&labelColor=1A1712)
 
-Criei um engenheiro de corrida virtual para ajudar os pilotos de F1 25 a perceber onde perdem tempo e como melhorar. Os painéis de telemetria adaptam-se aos treinos, à qualificação e à corrida. O piloto pode rever sessões gravadas, comparar voltas e pedir ao assistente de IA que interprete os dados e sugira ajustes ao carro.
+**Backend & Dados**
 
-*TypeScript, React, Electron, UDP*
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white&labelColor=1A1712)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=1A1712)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=1A1712)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white&labelColor=1A1712)
 
-### [Loumer](https://github.com/Duartepxto/Loumer)
+**Desktop, Mobile & Ferramentas**
 
-Desenvolvi uma aplicação Android para ciclistas de downhill e enduro perceberem em que partes do percurso ganharam ou perderam tempo. A aplicação grava a descida por GPS com o ecrã bloqueado, reconhece a pista e compara cada setor com a melhor marca pessoal ou com a descida de um amigo.
+![Electron](https://img.shields.io/badge/Electron-9FEAF9?style=flat-square&logo=electron&logoColor=white&labelColor=1A1712)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=white&labelColor=1A1712)
+![Expo](https://img.shields.io/badge/Expo-FFFFFF?style=flat-square&logo=expo&logoColor=white&labelColor=1A1712)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&labelColor=1A1712)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white&labelColor=1A1712)
+![Vercel](https://img.shields.io/badge/Vercel-FFFFFF?style=flat-square&logo=vercel&logoColor=white&labelColor=1A1712)
+![Railway](https://img.shields.io/badge/Railway-FFFFFF?style=flat-square&logo=railway&logoColor=white&labelColor=1A1712)
 
-*React Native, Expo, SQLite, GPS*
+---
 
-### [Clara](https://github.com/Duartepxto/Clara)
-
-Criei uma aplicação para ajudar quem tem um PC lento a perceber a causa e a decidir o que fazer. A Clara cruza o consumo de recursos com os registos do Windows, mostra o espaço ocupado por cada pasta e explica que programas arrancam com o sistema. O utilizador pode rever e reverter alterações ao arranque.
-
-*JavaScript, Electron, Windows*
-
-<details>
-<summary>English version</summary>
-
-I'm a Computer Systems Engineering student at UPCA based in Braga, Portugal. I'm looking for a **full-time remote junior full-stack role** or a **software engineering internship**.
-
-[LinkedIn](https://www.linkedin.com/in/duarte-peixoto-b96189397/) · [Try LoveReality](https://loja-lovereality.vercel.app/en)
-
-**[LoveReality](https://github.com/Duartepxto/loja-lovereality)** — Built a storefront in Portuguese, English and Spanish where shoppers can pick garments from a campaign photo and place a test order. I linked Stripe Checkout to order history and inventory, including stock restoration after cancellation.
-
-**[Clipy](https://github.com/Duartepxto/Clipy)** — Built a visual workspace for coordinating AI agents. Users can delegate work, follow handoffs and set approval rules. Each agent has its own memory and routines. I integrated Claude Code, OpenCode and Codex. A friend’s project, Orbit, inspired the interface design.
-
-**[F1 Engineer](https://github.com/Duartepxto/f1-engineer)** — Built a virtual race engineer for F1 25 to help drivers find where they lose time. Live telemetry dashboards adapt to practice, qualifying and races. Drivers can replay sessions, compare laps and ask an AI assistant for setup advice based on their data.
-
-**[Loumer](https://github.com/Duartepxto/Loumer)** — Built an Android app that helps downhill and enduro riders pinpoint where they gain or lose time. It records GPS tracks with the screen locked, recognises trails and compares each sector against a personal best or a friend’s run.
-
-**[Clara](https://github.com/Duartepxto/Clara)** — Built a Windows app that helps people investigate a slow PC. Clara combines resource usage with event logs, maps disk space by folder and lets users review and reverse changes to startup apps.
-
-</details>
+<sub>Disponível para oportunidades <b>remotas júnior</b> (full-time ou part-time). Contacto direto pelo <a href="https://www.linkedin.com/in/duarte-peixoto-b96189397/">LinkedIn</a>.</sub>
