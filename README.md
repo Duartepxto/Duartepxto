@@ -87,14 +87,13 @@ Desenvolvo software focado em problemas práticos de plataformas web com pagamen
       <a href="https://github.com/Duartepxto/Clara"><b>Clara</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Windows-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Windows" />
       <br />
-      <sub>Diagnóstico de PC lento cruzando consumo de recursos e registos do Windows, análise de disco e gestão reversível de arranque.</sub>
+      <sub>Manutenção de Windows num só sítio: diagnóstico de lentidão, limpeza, mapa do disco, apps e arranque, com um widget de vidro líquido no ambiente de trabalho.</sub>
       <br /><br />
-      <code>JavaScript</code> <code>Electron</code> <code>Windows</code>
+      <code>JavaScript</code> <code>Electron</code> <code>Node.js</code> <code>PowerShell</code>
+      &nbsp;·&nbsp; <a href="https://github.com/Duartepxto/Clara/releases/latest"><sub>Descarregar ↗</sub></a>
     </td>
   </tr>
 </table>
-
-> 
 
 ---
 
