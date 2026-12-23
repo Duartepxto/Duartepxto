@@ -48,14 +48,14 @@ Desenvolvo software focado em problemas práticos de plataformas web com pagamen
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/f1-engineer">
-        <img src="https://raw.githubusercontent.com/Duartepxto/f1-engineer/main/docs/media/corrida.png" alt="F1 Engineer" width="320" height="200" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Duartepxto/main/f1-engineer.webp" alt="F1 Engineer" width="320" height="200" />
       </a>
     </td>
     <td valign="middle">
       <a href="https://github.com/Duartepxto/f1-engineer"><b>F1 Engineer</b></a> &nbsp;
       <img src="https://img.shields.io/badge/Desktop%20%C2%B7%20Tempo%20Real-FFB04D?style=flat-square&labelColor=1A1712" alt="Desktop · Tempo Real" />
       <br />
-      <sub>Telemetria em tempo real via UDP para F1 25, painéis adaptativos por sessão, comparação de voltas e assistente de IA para setups.</sub>
+      <sub>Telemetria em tempo real via UDP para F1 25, com grafismo de transmissão, 27 mapas de pista, comparação de voltas e assistente de IA para setups.</sub>
       <br /><br />
       <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>UDP</code>
     </td>
