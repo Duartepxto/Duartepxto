@@ -11,9 +11,25 @@
 
 ### O que construo
 
-Desenvolvo software focado em problemas práticos de plataformas web com pagamentos reais a apps desktop/mobile que processam telemetria em tempo real e coordenam agentes de IA.
+Desenvolvo projetos web, desktop e mobile: uma loja com pagamentos em modo de teste, telemetria em tempo real e coordenação de agentes de IA.
 
 <table>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://github.com/Duartepxto/altiva">
+        <img src="https://raw.githubusercontent.com/Duartepxto/altiva/main/docs/site/configurador.jpg" alt="Altiva" width="320" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/Duartepxto/altiva"><b>Altiva</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Web%20%C2%B7%203D-F1E7D0?style=flat-square&labelColor=1A1712" alt="Web · 3D" />
+      <br />
+      <sub>Stand online com carros modelados em 3D por código, páginas interativas e um configurador para o Porsche 911 GT3 RS. Projeto de portfólio, sem ligação às marcas.</sub>
+      <br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Python</code>
+      &nbsp;·&nbsp; <a href="https://duartepxto.github.io/altiva/"><sub>Demo (computador) ↗</sub></a>
+    </td>
+  </tr>
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/Clipy">
@@ -27,6 +43,23 @@ Desenvolvo software focado em problemas práticos de plataformas web com pagamen
       <sub>Workspace visual para coordenar equipas de agentes de IA (Claude Code, OpenCode e Codex) com memória, rotinas e aprovações.</sub>
       <br /><br />
       <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>WebSocket</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
+      <a href="https://github.com/Duartepxto/Loumer">
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/home.webp" alt="Loumer Início" height="196" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/track.webp" alt="Loumer Pista" height="196" />
+        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/record.webp" alt="Loumer Gravar" height="196" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/Duartepxto/Loumer"><b>Loumer</b></a> &nbsp;
+      <img src="https://img.shields.io/badge/Mobile%20%C2%B7%20GPS-F1E7D0?style=flat-square&labelColor=1A1712" alt="Mobile · GPS" />
+      <br />
+      <sub>App Android para downhill e enduro com gravação GPS em segundo plano, deteção de pistas e comparação por setor.</sub>
+      <br /><br />
+      <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>SQLite</code>
     </td>
   </tr>
   <tr>
@@ -45,6 +78,11 @@ Desenvolvo software focado em problemas práticos de plataformas web com pagamen
       &nbsp;·&nbsp; <a href="https://loja-lovereality.vercel.app/pt"><sub>Demo ↗</sub></a>
     </td>
   </tr>
+</table>
+
+### Projetos mais pequenos
+
+<table>
   <tr>
     <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/f1-engineer">
@@ -58,23 +96,6 @@ Desenvolvo software focado em problemas práticos de plataformas web com pagamen
       <sub>Telemetria em tempo real via UDP para F1 25, com grafismo de transmissão, 27 mapas de pista, comparação de voltas e assistente de IA para setups.</sub>
       <br /><br />
       <code>TypeScript</code> <code>React</code> <code>Electron</code> <code>UDP</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="340" align="center" valign="middle">
-      <a href="https://github.com/Duartepxto/Loumer">
-        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/home.webp" alt="Loumer Início" height="196" />
-        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/track.webp" alt="Loumer Pista" height="196" />
-        <img src="https://raw.githubusercontent.com/Duartepxto/Loumer/main/site/shots/record.webp" alt="Loumer Gravar" height="196" />
-      </a>
-    </td>
-    <td valign="middle">
-      <a href="https://github.com/Duartepxto/Loumer"><b>Loumer</b></a> &nbsp;
-      <img src="https://img.shields.io/badge/Mobile%20%C2%B7%20GPS-F1E7D0?style=flat-square&labelColor=1A1712" alt="Mobile · GPS" />
-      <br />
-      <sub>App Android para downhill e enduro com gravação GPS em segundo plano, deteção de pistas e comparação por setor.</sub>
-      <br /><br />
-      <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>SQLite</code>
     </td>
   </tr>
   <tr>
