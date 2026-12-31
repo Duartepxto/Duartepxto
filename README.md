@@ -64,6 +64,17 @@ Desenvolvo projetos web, desktop e mobile: uma loja com pagamentos em modo de te
   </tr>
   <tr>
     <td width="340" align="center" valign="middle">
+      <sub>Imagens em breve</sub>
+    </td>
+    <td valign="middle">
+      <b>Triplo</b> &nbsp;
+      <img src="https://img.shields.io/badge/Em%20desenvolvimento-FFB04D?style=flat-square&labelColor=1A1712" alt="Em desenvolvimento" />
+      <br />
+      <sub>Marcador automático de dardos: uma câmara deteta onde o dardo ficou e a pontuação aparece no ecrã. Em fase inicial.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" align="center" valign="middle">
       <a href="https://github.com/Duartepxto/loja-lovereality">
         <img src="https://raw.githubusercontent.com/Duartepxto/Duartepxto/main/lovereality-scroll.gif" alt="LoveReality" width="320" height="200" />
       </a>
