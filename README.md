@@ -64,13 +64,15 @@ Desenvolvo projetos web, desktop e mobile: uma loja com pagamentos em modo de te
   </tr>
   <tr>
     <td width="340" align="center" valign="middle">
-      <sub>Imagens em breve</sub>
+      <img src="https://raw.githubusercontent.com/Duartepxto/Duartepxto/main/triplo.jpg" alt="Triplo a reconhecer três dardos em vídeo simulado" width="320" />
     </td>
     <td valign="middle">
       <b>Triplo</b> &nbsp;
       <img src="https://img.shields.io/badge/Em%20desenvolvimento-FFB04D?style=flat-square&labelColor=1A1712" alt="Em desenvolvimento" />
       <br />
-      <sub>Marcador automático de dardos: uma câmara deteta onde o dardo ficou e a pontuação aparece no ecrã. Em fase inicial.</sub>
+      <sub>Marcador automático de dardos para Android. Já dá para jogar 301, 501, 701, 901 e cricket, com os dardos inseridos à mão ou reconhecidos pela câmara. Deteção testada com vídeo simulado, ainda não num alvo real.</sub>
+      <br /><br />
+      <code>TypeScript</code> <code>React</code> <code>Python</code>
     </td>
   </tr>
   <tr>
